@@ -1,6 +1,6 @@
 # Hi, I'm Aqeel Abbas 👋
 
-### Software Engineering Student | MERN Stack Developer
+### Software Engineering Student | Full Stack python Developer
 
 I'm a Software Engineering student focused on building practical, scalable,
 and user-friendly software solutions. I enjoy turning ideas into real
@@ -13,8 +13,8 @@ data structures, web development, and software engineering.
 
 - 🎓 Software Engineering student
 - 💻 Focused on Web Development and Software Engineering
-- 🌱 Currently learning React.js, Node.js, and modern web development
-- 🧠 Strengthening Data Structures & Algorithms
+- 🌱 Currently learning React.js , Python , FastApi ,and modern web development
+- 🧠 Strengthening Data Structures  & Algorithms
 - 🗄️ Learning database design and SQL
 - 🔧 Interested in building practical and real-world applications
 - 📚 Continuously improving through projects and hands-on practice
@@ -33,10 +33,9 @@ data structures, web development, and software engineering.
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
+### Backend & API
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ### Tools & Version Control
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -75,7 +74,7 @@ featuring data structures, database connectivity, and role-based functionality.
 ```text
 React.js
    ↓
-Node.js & Backend Development
+Python,FastApi
    ↓
 SQL & Database Development
    ↓
