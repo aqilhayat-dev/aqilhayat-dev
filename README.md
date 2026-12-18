@@ -1,6 +1,6 @@
 # Hi, I'm Aqeel Abbas 👋
 
-### Software Engineering Student | Full Stack Developer | Aspiring AI Engineer
+### Software Engineering Student |Python Full Stack Developer | Aspiring AI Engineer
 
 I'm a Software Engineering student passionate about building practical, scalable, and user-friendly software solutions. I enjoy turning ideas into real-world applications while continuously improving my skills in software development, machine learning, and problem-solving.
 
